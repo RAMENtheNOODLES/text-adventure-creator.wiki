@@ -1,6 +1,3 @@
-# File Structure
----
-
 The file structure goes as follows:
 ```
 .
