@@ -32,7 +32,7 @@
   - Example:
     - `goto > middle: story`
   - Usage:
-    - `goto > [chapter]: [file in the chapter]`
+    - `goto > [chapter]: [file in the chapter]`[^2]
   - The command switches to another file in ***another*** chapter, set the file to **story** to read the main file
 - Stop, (optional color): (Optional Message)
   - Example:
@@ -47,6 +47,19 @@
 - Plugin
   - This command is currently not implemented
 
+## Colors
+The colors that are supported are the ones from Colorama.
+
+These include:
+- Black
+- Red
+- Green
+- Yellow
+- Blue
+- Magenta
+- Cyan
+- White
 ---
 [Return to the Table of Contents](toc.md)
+
 [^1]: The colors you can use are: Black, Red, Green, Yellow, Blue, Magenta, Cyan, and White
