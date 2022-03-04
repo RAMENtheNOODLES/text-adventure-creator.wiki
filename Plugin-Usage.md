@@ -32,6 +32,3 @@ There are some unique commands as well:
   - Usage:
     - `run > [function name]`
   - The run command allows you to run a function within a plugin file.
-
----
-[Return to Table of Contents](toc.md)
