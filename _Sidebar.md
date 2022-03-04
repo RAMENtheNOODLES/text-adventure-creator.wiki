@@ -1,4 +1,4 @@
-# [Home](https://github.com/RAMENtheNOODLES/text-adventure-creator/wiki)
+### [Home](https://github.com/RAMENtheNOODLES/text-adventure-creator/wiki)
 
 ###### [Instructions](https://github.com/RAMENtheNOODLES/text-adventure-creator/wiki/instructions)
 
