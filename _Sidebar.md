@@ -1,7 +1,9 @@
-### [Home](https://github.com/RAMENtheNOODLES/text-adventure-creator/wiki)
+**[Home](https://github.com/RAMENtheNOODLES/text-adventure-creator/wiki)**
 
-###### [Instructions](https://github.com/RAMENtheNOODLES/text-adventure-creator/wiki/instructions)
+### Guides
 
-###### [File Structure](https://github.com/RAMENtheNOODLES/text-adventure-creator/wiki/file-structure)
+  [Instructions](https://github.com/RAMENtheNOODLES/text-adventure-creator/wiki/instructions)
 
-###### [Plugin Usage](https://github.com/RAMENtheNOODLES/text-adventure-creator/wiki/plugin-usage)
+  [File Structure](https://github.com/RAMENtheNOODLES/text-adventure-creator/wiki/file-structure)
+
+  [Plugin Usage](https://github.com/RAMENtheNOODLES/text-adventure-creator/wiki/plugin-usage)
