@@ -7,8 +7,8 @@ The file structure goes as follows:
 │   ├── plugin_usage.md         # Usage of plugins
 │   └── instructions.md         # Instructions on how to use TAC
 ├── [chapter_name]              # Name of the chapter, you can add as many as you want, but you have to have at least one
-│   ├── story.txt               # Required file that contains the story for the chapter
-│   ├── [area_name].txt         # Optional secondary file that contains the story for an area
+│   ├── story.tac               # Required file that contains the story for the chapter
+│   ├── [area_name].tac         # Optional secondary file that contains the story for an area
 │   └── ...                     # You can add as many area files as you want
 ├── story_chapters.txt          # Required file that contains the names of all the chapters (the folder name)
 └── plugins                     # Optional folder that contains all of the plugins for the adventure
