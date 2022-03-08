@@ -39,13 +39,17 @@
     - `stop: You won!`
     - `stop`
     - `stop, red: You lost...`
-  - Usage
+  - Usage:
     - `stop`
-    - `stop: [Display text]`
-    - `stop, [color]: [Display text]`
+    - `stop: [display text]`
+    - `stop, [color]: [display text]`
   - This command stops the program and optionally displays a message to the user in an optional color.
-- Plugin
-  - This command is currently not implemented
+- Plugin > (plugin_name)
+  - Example:
+    - `plugin > example`
+  - Usage:
+    - `plugin > [plugin name]`
+  - This command allows you to run a custom plugin file which has more functionality than a regular `.tac` file.
 
 ## Colors
 The colors that are supported are the ones from Colorama.
