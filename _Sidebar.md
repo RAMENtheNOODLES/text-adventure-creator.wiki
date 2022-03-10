@@ -13,3 +13,5 @@
 ### Misc
 
 [Future Plans](https://github.com/RAMENtheNOODLES/text-adventure-creator/wiki/Future-Plans)
+
+[Change logs](https://github.com/RAMENtheNOODLES/text-adventure-creator/wiki/change-logs)
