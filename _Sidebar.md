@@ -1,6 +1,6 @@
 ### **[Home](https://github.com/RAMENtheNOODLES/text-adventure-creator/wiki)**
 
-<details> <summary>Guides</summary>
+### Guides
 
 [Instructions](https://github.com/RAMENtheNOODLES/text-adventure-creator/wiki/instructions)
 
@@ -10,12 +10,10 @@
 
 [Step by Step](https://github.com/RAMENtheNOODLES/text-adventure-creator/wiki/step-by-step)
 
-</details>
+[Creating a Custom Command](https://github.com/RAMENtheNOODLES/text-adventure-creator/wiki/custom-commands)
 
-<details> <summary>Misc</summary>
+### Misc
 
 [Future Plans](https://github.com/RAMENtheNOODLES/text-adventure-creator/wiki/Future-Plans)
 
 [Change logs](https://github.com/RAMENtheNOODLES/text-adventure-creator/wiki/change-logs)
-
-</details>
