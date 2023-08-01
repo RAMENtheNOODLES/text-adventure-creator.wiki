@@ -4,4 +4,4 @@ Welcome to the text-adventure-creator wiki! Please use this wiki as a guide for 
 
 This wiki goes through all of the [normal](https://github.com/RAMENtheNOODLES/text-adventure-creator/wiki/instructions) commands as well as the unique [plugin](https://github.com/RAMENtheNOODLES/text-adventure-creator/wiki/plugin-usage) commands. There is also a [step by step](https://github.com/RAMENtheNOODLES/text-adventure-creator/wiki/step-by-step) guide (currently not made yet) that will go through every step to create a text-based adventure game, with TAC. If you have any requests please make a new discussion post under the [ideas](https://github.com/RAMENtheNOODLES/text-adventure-creator/discussions/categories/ideas) category.
 
-I will try to update the wiki whenever I add a new feature, so TAC is as easy to understand as possible.
+***I am now trying to pick this project back up after not working on it for a while. I will try to improve this project, as well as add to it.***
